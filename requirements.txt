@@ -1,0 +1,10 @@
+# LLM API & SDK examples (llm_api_sdk_examples_1.py, llm_apis.ipynb)
+openai
+anthropic
+litellm
+httpx
+langchain
+langchain-openai
+langchain-anthropic
+langchain-core
+langgraph
